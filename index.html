@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Freelance data analyst in Hyderabad. Power BI and Excel dashboards, SQL and Python analysis.">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ram Rohith Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: split hero, slicer-filtered project rows, services grid, process, background, contact */
+:root{--bg:#f3f6f8;--panel:#fff;--fg:#10222e;--muted:#4d6270;--line:#d3dee5;--accent:#0b7a68;--on:#fff;--band:#10222e;--bandfg:#eef6f6;--bandmuted:#a9c0c9;
+--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c161d;--panel:#14222c;--fg:#e8f0f3;--muted:#9db1bd;--line:#273a46;--accent:#3fd0b2;--on:#06251f;--band:#182b37;--bandfg:#eef6f6;--bandmuted:#a9c0c9;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c161d;--panel:#14222c;--fg:#e8f0f3;--muted:#9db1bd;--line:#273a46;--accent:#3fd0b2;--on:#06251f;--band:#182b37;--bandfg:#eef6f6;--bandmuted:#a9c0c9;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--body)}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5vw,3.7rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:800}h3{font-size:1.3rem;font-weight:600}
+p{margin:0}a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-block:1.1rem}
+nav strong{font:800 1.15rem var(--head)}
+nav div{display:flex;flex-wrap:wrap;gap:1.25rem}nav a{color:var(--muted);text-decoration:none;font-weight:500}nav a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:3rem;align-items:center;padding-block:2.5rem 3.5rem}
+.hero>*{min-width:0}
+.lead{color:var(--muted);font-size:1.12rem;margin-top:1.1rem;max-width:34rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.7rem}
+.btn{display:inline-block;padding:.75rem 1.25rem;border:1.5px solid var(--accent);border-radius:4px;font:600 .95rem var(--body);text-decoration:none;cursor:pointer;background:transparent;color:var(--accent)}
+.btn.solid{background:var(--accent);color:var(--on)}
+.hero figure{margin:0;background:var(--panel);border:1px solid var(--line);padding:10px;border-radius:6px;box-shadow:0 20px 45px -25px rgba(0,20,35,.45)}
+.hero img{display:block;width:100%}figcaption{font-size:.85rem;color:var(--muted);padding-top:.5rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);margin:0;padding:0}
+.kpis div{padding:1.1rem .5rem}.kpis dt{font:800 1.9rem var(--head);color:var(--accent)}.kpis dd{margin:0;color:var(--muted);font-size:.9rem;line-height:1.4}
+section{padding-block:4rem 0}.intro{color:var(--muted);margin-top:.6rem;max-width:40rem}
+.slicer{display:flex;flex-wrap:wrap;gap:2px;margin-block:1.5rem 2rem}
+.slicer button,.pages button{font:500 .9rem var(--body);border:1px solid var(--line);background:var(--panel);color:var(--fg);padding:.55rem 1rem;cursor:pointer}
+.slicer button[aria-pressed=true],.pages button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.projects{display:grid;gap:1.5rem}
+.project{display:grid;grid-template-columns:1.65fr 1fr;gap:1.75rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.1rem}
+.project>*{min-width:0}
+.zoom{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in}.zoom img{display:block;width:100%;height:auto}
+.pages{display:flex;flex-wrap:wrap;gap:2px;margin-top:.5rem}.pages button{font-size:.82rem;padding:.4rem .75rem}
+.info{align-self:center}.tool{font-size:.85rem;font-weight:600;color:var(--accent);margin-bottom:.35rem}
+.q{margin-top:.7rem;font-size:1.05rem}ul{padding-left:1.1rem;margin:.9rem 0 0;color:var(--muted)}li{margin-bottom:.25rem}
+.sql{margin-top:1.5rem;border:1px dashed var(--line);border-radius:6px;padding:1.25rem}.sql p{color:var(--muted);margin-top:.4rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:1.75rem}
+.grid>div{background:var(--panel);padding:1.4rem}.grid p{color:var(--muted);margin-top:.5rem}
+ol.steps{list-style:none;padding:0;margin:1.75rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--accent);padding-top:.8rem;color:var(--muted)}
+.steps li b{display:block;color:var(--fg);font:600 1.15rem var(--head)}.steps li b::before{content:counter(s) ". "}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;margin-top:1.75rem}.two>*{min-width:0}
+.two h3{margin-bottom:.5rem}.two .block{margin-bottom:2rem}.meta{color:var(--muted);font-size:.9rem}
+dl.skills{margin:0}.skills dt{font-weight:600;margin-top:.9rem}.skills dt:first-child{margin-top:0}.skills dd{margin:0;color:var(--muted)}
+footer{background:var(--band);color:var(--bandfg);margin-top:5rem;padding-block:3.5rem}
+footer p{color:var(--bandmuted);margin-top:.7rem;max-width:36rem}
+.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.contacts>div{min-width:0;border:1px solid var(--bandmuted);border-radius:6px;padding:1.1rem;display:flex;flex-direction:column;gap:.6rem;align-items:flex-start}
+.contacts a{color:var(--bandfg);overflow-wrap:anywhere;font-weight:500}
+.contacts .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto}.contacts .row .gbtn{margin-top:0}
+.contacts .gbtn{font:500 .85rem var(--body);border:1px solid var(--bandmuted);border-radius:4px;padding:.35rem .8rem;margin-top:auto;text-decoration:none}
+.contacts button{font:500 .85rem var(--body);background:transparent;color:var(--bandfg);border:1px solid var(--bandmuted);border-radius:4px;padding:.35rem .8rem;cursor:pointer;margin-top:auto}
+dialog{border:0;padding:0;background:var(--panel);color:var(--fg);width:min(1340px,96vw);max-width:96vw;max-height:94vh;border-radius:6px}
+dialog::backdrop{background:rgba(5,12,18,.85)}
+.dbar{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.5rem .75rem;position:sticky;top:0;left:0;background:var(--panel)}
+.scroll{overflow:auto}.scroll img{display:block;width:100%}
+@media (max-width:860px){.hero,.project,.two{grid-template-columns:1fr;gap:1.5rem}.grid{grid-template-columns:1fr 1fr}.steps,.kpis{grid-template-columns:1fr 1fr!important}.contacts{grid-template-columns:1fr}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.scroll img{width:900px;max-width:none}}
+</style>
+</head><body>
+<header class="wrap">
+<nav aria-label="Main"><strong>Ram Rohith Buhyavarapu</strong><div><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<div><h1>Dashboards that turn your raw data into clear decisions</h1>
+<p class="lead">I'm a freelance data analyst in Hyderabad. I clean your data, analyse it with SQL and Python, and build Power BI or Excel reports your team can read at a glance.</p>
+<div class="cta"><a class="btn solid" href="#contact">Discuss your project</a><a class="btn" href="#work">See my dashboards</a></div></div>
+<figure><img src="img/rfm.png" alt="Customer segmentation and RFM dashboard built in Power BI"><figcaption>Customer segmentation and RFM report, Power BI</figcaption></figure>
+</div>
+<dl class="kpis">
+<div><dt>7</dt><dd>dashboards shown below</dd></div>
+<div><dt>10+</dt><dd>datasets cleaned and validated as an intern</dd></div>
+<div><dt>3+</dt><dd>reporting workflows automated as an intern</dd></div>
+<div><dt>2–3 h</dt><dd>estimated manual work saved per week by that automation</dd></div>
+</dl>
+</header>
+<main class="wrap">
+<section id="work"><h2>Selected work</h2><p class="intro">Portfolio projects across sales, finance, customers and operations. Filter by tool or area, and select any dashboard to enlarge it.</p>
+<div class="slicer" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="powerbi" aria-pressed="false">Power BI</button><button type="button" data-f="excel" aria-pressed="false">Excel</button><button type="button" data-f="sales" aria-pressed="false">Sales</button><button type="button" data-f="finance" aria-pressed="false">Finance</button><button type="button" data-f="customers" aria-pressed="false">Customers</button><button type="button" data-f="people" aria-pressed="false">HR</button><button type="button" data-f="operations" aria-pressed="false">Operations</button><button type="button" data-f="education" aria-pressed="false">Education</button></div>
+<div class="projects">
+<article class="project" id="p-rfm" data-tags="powerbi customers">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge Customer segmentation and RFM dashboard"><img src="img/rfm.png" alt="Customer segmentation and RFM dashboard" loading="lazy"></button></div>
+<div class="info"><p class="tool">Power BI</p><h3>Customer segmentation and RFM</h3><p class="q">Which customers are loyal, at risk or already lost?</p><ul><li>Recency, frequency and monetary value for each customer</li><li>Loyal, Potential, At-risk and Lost segments by city</li><li>Customer table to pick out who to follow up</li></ul></div></article>
+<article class="project" id="p-fin" data-tags="powerbi finance">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge Financial performance dashboard"><img src="img/fin-review.png" alt="Financial performance dashboard" loading="lazy"></button><div class="pages" role="group" aria-label="Report pages"><button type="button" data-img="img/fin-review.png" aria-pressed="true">Review</button><button type="button" data-img="img/fin-income.png" aria-pressed="false">Income statement</button><button type="button" data-img="https://drive.google.com/file/d/1B7oXTrodRvGBXw8EbQ9yxG75cQFl_Go6/view?usp=sharing" aria-pressed="false">Expenses</button><button type="button" data-img="img/fin-variance.png" aria-pressed="false">Variance</button></div></div>
+<div class="info"><p class="tool">Power BI · 4 report pages</p><h3>Financial performance</h3><p class="q">Where does the money come from, where does it go, and how far is it from budget?</p><ul><li>Revenue, expenses, net profit, margin and ROI</li><li>Spending by vendor and month</li><li>Actual against budget by department</li></ul></div></article>
+<article class="project" id="p-retail" data-tags="powerbi sales">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge Retail sales dashboard"><img src="img/retail.png" alt="Retail sales dashboard" loading="lazy"></button></div>
+<div class="info"><p class="tool">Power BI</p><h3>Retail sales</h3><p class="q">Which regions, products and states drive sales and profit?</p><ul><li>$2.30M sales and $286.40K profit at a glance</li><li>Regional profit breakdown and state map</li><li>Top five products and product categories</li></ul></div></article>
+<article class="project" id="p-health" data-tags="powerbi operations">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge Healthcare patient analysis dashboard"><img src="img/health.png" alt="Healthcare patient analysis dashboard" loading="lazy"></button></div>
+<div class="info"><p class="tool">Power BI</p><h3>Healthcare patient analysis</h3><p class="q">How are admissions, recovery and readmissions trending by department?</p><ul><li>Inpatient and outpatient admissions over time</li><li>Recovery status and treatment duration by disease</li><li>Department filter across the whole page</li></ul></div></article>
+<article class="project" id="p-hr" data-tags="powerbi people">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge HR attrition dashboard"><img src="img/hr.png" alt="HR attrition dashboard" loading="lazy"></button></div>
+<div class="info"><p class="tool">Power BI</p><h3>HR attrition</h3><p class="q">How does the workforce break down by role, age, pay and department?</p><ul><li>Views by job role, age group and salary band</li><li>Education field and department comparisons</li><li>One-click department filter</li></ul></div></article>
+<article class="project" id="p-student" data-tags="excel education">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge Student performance dashboard"><img src="img/student.png" alt="Student performance dashboard" loading="lazy"></button></div>
+<div class="info"><p class="tool">Excel · PivotCharts</p><h3>Student performance</h3><p class="q">How do marks and attendance compare across classes and subjects?</p><ul><li>Class and subject averages</li><li>Top five students and grade distribution</li><li>Subject slicer</li></ul></div></article>
+<article class="project" id="p-inventory" data-tags="excel operations">
+<div class="shot"><button type="button" class="zoom" aria-label="Enlarge Inventory management dashboard"><img src="img/inventory.png" alt="Inventory management dashboard" loading="lazy"></button></div>
+<div class="info"><p class="tool">Excel · PivotCharts</p><h3>Inventory management</h3><p class="q">What is in stock, what is pending and what needs reordering?</p><ul><li>Stock by warehouse and product</li><li>Pending orders and reorder status</li><li>Category slicer</li></ul></div></article>
+</div>
+<div class="sql"><h3>SQL sales analysis</h3><p>Joins, aggregations, window functions and subqueries used to study sales trends across several dimensions and support business recommendations.</p></div>
+</section>
+<section id="services"><h2>How I can help</h2>
+<div class="grid">
+<div><h3>Power BI dashboards</h3><p>Interactive reports with DAX measures, Power Query models, slicers and KPI cards.</p></div>
+<div><h3>Excel dashboards</h3><p>PivotTables, PivotCharts, XLOOKUP and slicers in a workbook you already know how to use.</p></div>
+<div><h3>Data cleaning</h3><p>Fixing inconsistencies and schema mismatches, with validation checks so the numbers can be trusted.</p></div>
+<div><h3>SQL analysis</h3><p>Queries on PostgreSQL or MySQL that answer specific business questions.</p></div>
+<div><h3>Customer segmentation</h3><p>RFM analysis and K-Means clustering to find high-value, at-risk and lost customers.</p></div>
+<div><h3>Report automation</h3><p>Python workflows for the data pulls and reports you repeat by hand.</p></div>
+</div></section>
+<section id="process"><h2>How a project runs</h2>
+<ol class="steps">
+<li><b>Brief</b>You tell me the decisions you need to make and share sample data.</li>
+<li><b>Clean</b>I check and prepare the data, and raise any gaps I find.</li>
+<li><b>Build</b>You review a draft dashboard and we adjust the measures and layout.</li>
+<li><b>Hand over</b>You get the final file and a walkthrough of how to use and refresh it.</li>
+</ol></section>
+<section id="about"><h2>Background</h2>
+<div class="two"><div>
+<div class="block"><h3>Data Analyst Intern, Infozit Solutions</h3><p class="meta">November 2025 to January 2026, Hyderabad</p><ul><li>Cleaned and validated 10+ datasets with Python and SQL</li><li>Added data quality rules that reduced reporting errors</li><li>Automated 3+ extraction and reporting workflows</li><li>Presented business reports and KPI summaries to stakeholders</li></ul></div>
+<div class="block"><h3>B.Tech in Computer Science (Data Science)</h3><p class="meta">Malla Reddy Institute of Technology and Science, Hyderabad, 2021 to 2025</p></div>
+<div class="block"><h3>Certifications</h3><ul><li>IBM Data Analysis with Python (Coursera)</li><li>Deloitte Data Analytics Virtual Program (Forage)</li><li>Microsoft AI Essentials (Microsoft)</li></ul></div>
+</div>
+<dl class="skills">
+<dt>Analysis and querying</dt><dd>SQL, Python (Pandas, NumPy), statistical analysis, RFM analysis</dd>
+<dt>BI and reporting</dt><dd>Power BI, DAX, Power Query, advanced Excel, KPI reporting</dd>
+<dt>Databases</dt><dd>PostgreSQL, MySQL, schema design, SQLAlchemy</dd>
+<dt>Machine learning (working knowledge)</dt><dd>Scikit-learn, XGBoost, K-Means, feature engineering</dd>
+<dt>Tools</dt><dd>Azure fundamentals, Docker, GitHub, GitLab</dd>
+</dl></div></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Tell me about your data</h2><p>Send a short note with what you want to track, where the data lives and when you need it.</p>
+<div class="contacts">
+<div><span>Email</span><a href="mailto:buhyavarapuramrohith@gmail.com?subject=Data%20project%20enquiry">buhyavarapuramrohith@gmail.com</a><a class="gbtn" href="https://mail.google.com/mail/?view=cm&fs=1&to=buhyavarapuramrohith%40gmail.com&su=Data%20project%20enquiry" target="_blank" rel="noopener">Send via Gmail</a></div>
+<div><span>Phone</span><a href="tel:+917780537903">+91 77805 37903</a><span class="row"><a class="gbtn" href="tel:+917780537903">Call now</a><a class="gbtn" href="https://wa.me/917780537903" target="_blank" rel="noopener">WhatsApp</a></span></div>
+<div><span>LinkedIn</span><a href="https://linkedin.com/in/ram-rohith-buhyavarapu-568288373" target="_blank" rel="noopener">linkedin.com/in/ram-rohith-buhyavarapu-568288373</a><a class="gbtn" href="https://www.linkedin.com/in/ram-rohith-buhyavarapu-568288373" target="_blank" rel="noopener">Open LinkedIn</a></div>
+</div></div></footer>
+<dialog id="box" aria-label="Enlarged dashboard"><div class="dbar"><span id="cap"></span><button type="button" class="btn" id="close">Close</button></div><div class="scroll"><img id="big" alt="" src="data:,"></div></dialog>
+<script>
+(function(){
+var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function press(group,b){group.forEach(function(x){x.setAttribute('aria-pressed',x===b)})}
+var f=$('.slicer button');
+f.forEach(function(b){b.onclick=function(){press(f,b);$('.project').forEach(function(p){p.hidden=b.dataset.f!=='all'&&p.dataset.tags.split(' ').indexOf(b.dataset.f)<0});document.querySelector('.sql').hidden=['all','sales'].indexOf(b.dataset.f)<0}});
+$('.project').forEach(function(p){var t=$('.pages button',p),i=p.querySelector('img');t.forEach(function(b){b.onclick=function(){press(t,b);i.src=b.dataset.img;i.alt=p.querySelector('h3').textContent+': '+b.textContent}})});
+var box=document.getElementById('box'),big=document.getElementById('big');
+$('.zoom').forEach(function(z){z.onclick=function(){var i=z.querySelector('img');big.src=i.getAttribute('src');big.alt=i.alt;document.getElementById('cap').textContent=i.alt;box.showModal()}});
+document.getElementById('close').onclick=function(){box.close()};
+box.onclick=function(e){if(e.target===box)box.close()};
+$('[data-copy]').forEach(function(b){var label=b.textContent;b.onclick=function(){function fail(){var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('a'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy'}
+try{navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent=label},1800)},fail)}catch(e){fail()}}});
+})();
+</script>
+</body></html>
